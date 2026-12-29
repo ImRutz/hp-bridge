@@ -1,0 +1,15 @@
+ffmpeg.exe — bundled decoder/transcoder for HPBridge's fast Remote HP stream.
+
+Source  : https://www.gyan.dev/ffmpeg/builds/  ("ffmpeg-release-essentials.zip",
+          extracted binary-only from ffmpeg-9.1-essentials_build/bin/ffmpeg.exe)
+Version : ffmpeg 9.1-essentials_build (www.gyan.dev)
+License : GPL v3 (this build is the "essentials" GPL build of FFmpeg;
+          see https://ffmpeg.org/legal.html and the FFmpeg source repository)
+
+Used only locally on this PC to decode the H.264 screen stream produced by
+`adb exec-out screenrecord` into MJPEG frames for the Remote HP page.
+If this binary is missing, HPBridge falls back to slow `screencap -p`
+screenshots (1–2 fps) for the live preview.
+
+An alternative ffmpeg can be supplied via the FFMPEG_PATH environment
+variable or by putting ffmpeg.exe on PATH.

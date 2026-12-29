@@ -1,0 +1,15 @@
+# build output
+/target/
+
+# local runtime data (never commit user data)
+/data/
+*.log
+
+# third-party binaries (fetch with tools/get-tools.ps1)
+/tools/ffmpeg/*.exe
+/tools/platform-tools/*.exe
+/tools/platform-tools/*.dll
+
+# python caches from tools/gen_demo_assets.py
+__pycache__/
+*.pyc
