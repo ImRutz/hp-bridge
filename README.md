@@ -7,6 +7,7 @@
 **HP Android ↔ PC dalam satu aplikasi desktop native.**
 Rust + egui · tanpa browser · tanpa server · tanpa internet.
 
+[![Download](https://img.shields.io/badge/download-v1.0.0%20portable-2ea44f?logo=github)](https://github.com/ImRutz/hp-bridge/releases/latest)
 [![Tests](https://img.shields.io/badge/tests-38%20passed-2ea44f)](#pengujian)
 [![Rust](https://img.shields.io/badge/Rust-1.100-000000?logo=rust&logoColor=white)](Cargo.toml)
 [![egui](https://img.shields.io/badge/egui-0.38-1f6feb)](Cargo.toml)
@@ -60,6 +61,14 @@ Tanpa HP tersambung, aplikasi otomatis memakai **Xiaomi 15 (Demo)** — perangka
 ## Menjalankan
 
 ### Biner siap pakai
+
+Unduh dari **[Releases](https://github.com/ImRutz/hp-bridge/releases/latest)**:
+
+- `hp-bridge-v1.0.0-windows-x64-portable.zip` (±47 MB) — **disarankan**, sudah berisi `hp-bridge.exe` + `adb.exe` + `ffmpeg.exe` + NOTICE. Ekstrak lalu jalankan `hp-bridge.exe`.
+- `hp-bridge.exe` (±10 MB) — hanya executable; ambil tools lewat skrip di bawah atau letakkan manual.
+- `SHA256SUMS.txt` — checksum SHA-256.
+
+Atau bangun sendiri:
 
 ```powershell
 cargo build --release
